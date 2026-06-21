@@ -1,4 +1,5 @@
-const { useState, useEffect, useRef } = React;
+import React, { useState, useEffect, useRef } from 'react'
+import ReactDOM from 'react-dom'
 
 function useInView(options = {}) {
     const ref = useRef(null);
@@ -1143,5 +1144,4 @@ function App() {
         </>
     );
 }
-
-ReactDOM.createRoot(document.getElementById('root')).render(<App />);
+export default App;
